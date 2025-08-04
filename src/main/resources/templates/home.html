@@ -3,6 +3,48 @@
       th:replace="fragments/website-layout :: layout(~{::main_content})">
 <body>
 <section th:fragment="main_content">
+
+    <!-- Bootstrap Carousel Slide Section -->
+    <div id="homeCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner" style="height: 400px;">
+            <div class="carousel-item active" style="background: url('/images/slide-01.jpg') center center / cover no-repeat;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h5>Women Collection 2018</h5>
+                    <p>NEW SEASON</p>
+                    <a href="/shop" class="btn btn-primary">Shop Now</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background: url('/images/slide-02.jpg') center center / cover no-repeat;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h5>Men New-Season</h5>
+                    <p>Jackets & Coats</p>
+                    <a href="/shop" class="btn btn-primary">Shop Now</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background: url('/images/slide-03.jpg') center center / cover no-repeat;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h5>Men Collection 2018</h5>
+                    <p>New arrivals</p>
+                    <a href="/shop" class="btn btn-primary">Shop Now</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- Existing Product Listing -->
     <h1 class="mb-4 text-center">Welcome to the Shop</h1>
     <p class="mb-4 text-center">You are browsing as a guest. Explore our products below!</p>
 
@@ -20,6 +62,7 @@
             </div>
         </div>
     </div>
+
 </section>
 </body>
 </html>
