@@ -18,6 +18,7 @@
             min-height: 100vh;
             background: linear-gradient(180deg, #4e73df 10%, #224abe 100%);
             color: white;
+            width: 280px
         }
         .sidebar a {
             color: white;
@@ -32,13 +33,23 @@
             background-color: rgba(255,255,255,0.2);
             border-radius: 5px;
         }
-        .sidebar .logout {
+         .sidebar .logout {
             margin-top: auto;
             background-color: #e74a3b;
             border-radius: 5px;
+            padding: 0.5rem 1rem;
+            text-align: center;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
         }
-        .sidebar .logout:hover {
+
+        .sidebar .logout:hover, .sidebar .logout:focus {
             background-color: #c0392b;
+            color: white;
+            text-decoration: none;
         }
 
         /* Card styles like SB Admin */
@@ -73,7 +84,9 @@
             <a th:href="@{/dashboard/categories}"><i class="bi bi-tags-fill"></i> Categories</a>
             <a th:href="@{/dashboard/users}"><i class="bi bi-people-fill"></i> Users</a>
             <a th:href="@{/dashboard/orders}"><i class="bi bi-bag-check-fill"></i> Orders</a>
-            <a th:href="@{/logout}" class="logout mt-auto p-2 text-center"><i class="bi bi-box-arrow-right"></i> Logout</a>
+            <a th:href="@{/logout}" class="logout d-flex align-items-center justify-content-center">
+                <i class="bi bi-box-arrow-right me-2"></i> Logout
+            </a>
         </nav>
 
         <!-- Main Content -->
